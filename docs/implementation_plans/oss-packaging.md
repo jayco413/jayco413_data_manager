@@ -54,6 +54,17 @@ New owner rule (reorganization decisions): every repository must work when clone
 - [x] [Model: anthropic/claude-opus-5-5] SECURITY.md / CODE_OF_CONDUCT.md re-copied from templates: reports go through GitHub private reporting, no personal email.
 - Packages are still 2.1.2: it has not been released, so the PostgreSql README text change ships in 2.1.2.
 
+## Follow-up: public republish with a fresh history (2026-12-12)
+
+- Owner decision: the repository is published with a single-commit history because the old history contained
+  internal details (employer addresses, internal names). The full history, PR and issue exports are archived
+  privately by the maintainer; the old GitHub repository was deleted and recreated under the same name.
+- Release publishing uses nuget.org Trusted Publishing (GitHub OIDC, `NuGet/login`), only from the public repository;
+  no API key is stored.
+- [x] [Model: anthropic/claude-opus-5-5] Fresh repository: orphan commit of the reviewed `master` tree, `develop` at the same commit; gitleaks clean.
+- [ ] [Model: anthropic/claude-opus-5-5] CI green on the new repository; flip public; enable secret scanning, push protection, Dependabot alerts/updates, private vulnerability reporting.
+- [ ] [Model: anthropic/claude-opus-5-5] Tag `v2.1.2` on `master` after inspecting the packed `.nupkg`/`.snupkg`; the release workflow publishes to nuget.org.
+
 ## Code paths and validation
 
 | Path | Verification |
