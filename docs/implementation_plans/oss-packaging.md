@@ -4,9 +4,8 @@
 
 Prepare `jayco413/jayco413_data_manager` to be a public, MIT-licensed open-source project whose
 `JayCo413.DataManager.*` packages would pass a nuget.org review (December 2026 reorganization; coordinator notes in
-the reorganization notes kept outside this repository). Do **not** publish packages and do **not** flip the repository
-public: the history shows the code was extracted from an employer's Azure DevOps project, so the right to open-source
-it is a decision for the owner.
+the reorganization notes kept outside this repository). Publishing the repository and the packages was held for an
+explicit owner decision; the owner later approved both (see the follow-up section below).
 
 ## Branch and workspace
 
@@ -57,7 +56,7 @@ New owner rule (reorganization decisions): every repository must work when clone
 ## Follow-up: public republish with a fresh history (2026-12-12)
 
 - Owner decision: the repository is published with a single-commit history because the old history contained
-  internal details (employer addresses, internal names). The full history, PR and issue exports are archived
+  internal details. The full history, PR and issue exports are archived
   privately by the maintainer; the old GitHub repository was deleted and recreated under the same name.
 - Release publishing uses nuget.org Trusted Publishing (GitHub OIDC, `NuGet/login`), only from the public repository;
   no API key is stored.
@@ -76,9 +75,8 @@ New owner rule (reorganization decisions): every repository must work when clone
 
 ## Validation record
 
-- Baseline before changes: 67 passed, 6 failed. The 6 failures are the live PostgreSQL integration tests: the
-  developer's `postgresql-test.local.json` points at the dev PostgreSQL server, which rejects this workstation's
-  address (`no pg_hba.conf entry`). Environment issue, not code; out of scope and reported to the owner.
+- Baseline before changes: 67 passed, 6 failed. The 6 failures are the live PostgreSQL integration tests, which
+  could not reach the configured local test server (environment issue, not code; out of scope).
 - After changes, without local PostgreSQL settings (CI situation): build 0 warnings / 0 errors; tests 67 passed,
   6 skipped; `dotnet pack -c Release -p:CI=true` produced 5 `.nupkg` + 5 `.snupkg` with dll, xml, README.md, icon.png,
   license expression and a SourceLink map in the pdb.
