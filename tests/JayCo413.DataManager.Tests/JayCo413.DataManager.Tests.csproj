@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="8.0.1">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.3.0" />
+    <PackageReference Include="xunit.v3" Version="3.2.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.5">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\JayCo413.DataManager.Base\JayCo413.DataManager.Base.csproj" />
+    <ProjectReference Include="..\..\src\JayCo413.DataManager.Excel\JayCo413.DataManager.Excel.csproj" />
+    <ProjectReference Include="..\..\src\JayCo413.DataManager.PostgreSql\JayCo413.DataManager.PostgreSql.csproj" />
+    <ProjectReference Include="..\..\src\JayCo413.DataManager.SqlServer\JayCo413.DataManager.SqlServer.csproj" />
+    <ProjectReference Include="..\..\src\JayCo413.DataManager.Sqlite\JayCo413.DataManager.Sqlite.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+</Project>

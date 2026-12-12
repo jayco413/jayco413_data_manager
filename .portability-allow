@@ -1,0 +1,3 @@
+# Justified exceptions for tools/Test-Portability.ps1.
+# Prod-to-dev copy tests use sample SQL Server-side backup paths; they run against an in-memory file system.
+pattern:^tests/JayCo413\.DataManager\.Tests/ProdToDev[A-Za-z]*Tests\.cs:\d+:.*[Dd]:\\+Backups

@@ -1,0 +1,40 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/JayCo413.DataManager.Base/JayCo413.DataManager.Base.csproj" />
+    <Project Path="src/JayCo413.DataManager.Excel/JayCo413.DataManager.Excel.csproj" />
+    <Project Path="src/JayCo413.DataManager.PostgreSql/JayCo413.DataManager.PostgreSql.csproj" />
+    <Project Path="src/JayCo413.DataManager.SqlServer/JayCo413.DataManager.SqlServer.csproj" />
+    <Project Path="src/JayCo413.DataManager.Sqlite/JayCo413.DataManager.Sqlite.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/JayCo413.DataManager.Tests/JayCo413.DataManager.Tests.csproj" />
+  </Folder>
+  <Folder Name="/Guidelines/">
+    <File Path="AGENTS.md" />
+  </Folder>
+  <Folder Name="/Pipelines/">
+    <File Path=".github/workflows/ci.yml" />
+    <File Path=".github/workflows/release.yml" />
+  </Folder>
+  <Folder Name="/Project Specific Guidelines/">
+    <File Path="Project Specific Guidelines/DATAMANAGER_PACKAGE_GUIDELINES.md" />
+  </Folder>
+  <Folder Name="/User Documentation/">
+    <File Path="User Documentation/USER_DOCUMENTATION.md" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitattributes" />
+    <File Path=".gitignore" />
+    <File Path=".editorconfig" />
+    <File Path=".portability-allow" />
+    <File Path="CHANGELOG.md" />
+    <File Path="CONTRIBUTING.md" />
+    <File Path="Directory.Build.props" />
+    <File Path="src/Directory.Build.props" />
+    <File Path="global.json" />
+    <File Path="nuget.config" />
+    <File Path="postgresql-test.local.json.example" />
+    <File Path="tools/Test-Portability.ps1" />
+    <File Path="README.md" />
+  </Folder>
+</Solution>

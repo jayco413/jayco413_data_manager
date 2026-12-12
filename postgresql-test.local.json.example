@@ -1,0 +1,7 @@
+{
+  "host": "db.example.internal",
+  "port": 5432,
+  "database": "example_dev",
+  "username": "example_dev",
+  "credentialTarget": "example-dev-db"
+}

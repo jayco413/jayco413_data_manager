@@ -1,0 +1,19 @@
+<Project>
+  <PropertyGroup>
+    <Version>2.1.2</Version>
+    <AssemblyVersion>2.1.0.0</AssemblyVersion>
+    <FileVersion>2.1.2.0</FileVersion>
+    <InformationalVersion>$(Version)</InformationalVersion>
+    <Authors>Slade Digital, LLC</Authors>
+    <Company>Slade Digital, LLC</Company>
+    <Copyright>Copyright © Slade Digital, LLC 2026</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/jayco413/jayco413_data_manager</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/jayco413/jayco413_data_manager</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <ContinuousIntegrationBuild Condition="'$(CI)' == 'true'">true</ContinuousIntegrationBuild>
+    <Deterministic>true</Deterministic>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <PackageTags>jayco413;data;database;data-access;dapper;migrations;sqlserver;sqlite;postgresql;excel</PackageTags>
+  </PropertyGroup>
+</Project>
