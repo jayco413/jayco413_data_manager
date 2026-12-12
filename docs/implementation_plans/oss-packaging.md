@@ -39,8 +39,8 @@ explicit owner decision; the owner later approved both (see the follow-up sectio
 - [x] [Model: anthropic/claude-opus-5-5] Original package icon (`assets/icon.png`).
 - [x] [Model: anthropic/claude-opus-5-5] LICENSE, CONTRIBUTING, SECURITY, CODE_OF_CONDUCT, CHANGELOG, .editorconfig, issue/PR templates, Dependabot.
 - [x] [Model: anthropic/claude-opus-5-5] CI workflow (build, test, pack, artifacts) and release workflow (tag -> test, pack, guarded nuget.org push, GitHub Release).
-- [ ] [Model: anthropic/claude-opus-5-5] PR to develop, review, merge; release to master; sync-back.
-- [ ] [Model: anthropic/claude-opus-5-5] Neutral GitHub description/topics; Dependabot alerts on. Visibility stays private.
+- [x] [Model: anthropic/claude-opus-5-5] PR to develop, review, merge; release to master; sync-back.
+- [x] [Model: anthropic/claude-opus-5-5] Neutral GitHub description/topics; Dependabot alerts on (visibility later changed by the owner's decision, below).
 
 ## Follow-up: portability (`feature/portability`)
 
@@ -61,8 +61,8 @@ New owner rule (reorganization decisions): every repository must work when clone
 - Release publishing uses nuget.org Trusted Publishing (GitHub OIDC, `NuGet/login`), only from the public repository;
   no API key is stored.
 - [x] [Model: anthropic/claude-opus-5-5] Fresh repository: orphan commit of the reviewed `master` tree, `develop` at the same commit; gitleaks clean.
-- [ ] [Model: anthropic/claude-opus-5-5] CI green on the new repository; flip public; enable secret scanning, push protection, Dependabot alerts/updates, private vulnerability reporting.
-- [ ] [Model: anthropic/claude-opus-5-5] Tag `v2.1.2` on `master` after inspecting the packed `.nupkg`/`.snupkg`; the release workflow publishes to nuget.org.
+- [x] [Model: anthropic/claude-opus-5-5] CI green on the new repository (independent review of #1 and #3, release #4, sync-back #5); gitleaks, author and portability checks on every commit; flip public; enable secret scanning, push protection, Dependabot alerts/updates, private vulnerability reporting.
+- [x] [Model: anthropic/claude-opus-5-5] Tag `v2.1.2` on `master` after inspecting the packed `.nupkg`/`.snupkg`; release run 49036695512 pushed all five packages and symbols to nuget.org through Trusted Publishing and created the GitHub Release.
 
 ## Code paths and validation
 
