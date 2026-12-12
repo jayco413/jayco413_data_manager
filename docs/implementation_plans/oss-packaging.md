@@ -4,9 +4,8 @@
 
 Prepare `jayco413/jayco413_data_manager` to be a public, MIT-licensed open-source project whose
 `JayCo413.DataManager.*` packages would pass a nuget.org review (December 2026 reorganization; coordinator notes in
-the reorganization notes kept outside this repository). Do **not** publish packages and do **not** flip the repository
-public: the history shows the code was extracted from an employer's Azure DevOps project, so the right to open-source
-it is a decision for the owner.
+the reorganization notes kept outside this repository). Publishing the repository and the packages was held for an
+explicit owner decision; the owner later approved both (see the follow-up section below).
 
 ## Branch and workspace
 
@@ -57,7 +56,7 @@ New owner rule (reorganization decisions): every repository must work when clone
 ## Follow-up: public republish with a fresh history (2026-12-12)
 
 - Owner decision: the repository is published with a single-commit history because the old history contained
-  internal details (employer addresses, internal names). The full history, PR and issue exports are archived
+  internal details. The full history, PR and issue exports are archived
   privately by the maintainer; the old GitHub repository was deleted and recreated under the same name.
 - Release publishing uses nuget.org Trusted Publishing (GitHub OIDC, `NuGet/login`), only from the public repository;
   no API key is stored.
