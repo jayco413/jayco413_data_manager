@@ -75,9 +75,8 @@ New owner rule (reorganization decisions): every repository must work when clone
 
 ## Validation record
 
-- Baseline before changes: 67 passed, 6 failed. The 6 failures are the live PostgreSQL integration tests: the
-  developer's `postgresql-test.local.json` points at the dev PostgreSQL server, which rejects this workstation's
-  address (`no pg_hba.conf entry`). Environment issue, not code; out of scope and reported to the owner.
+- Baseline before changes: 67 passed, 6 failed. The 6 failures are the live PostgreSQL integration tests, which
+  could not reach the configured local test server (environment issue, not code; out of scope).
 - After changes, without local PostgreSQL settings (CI situation): build 0 warnings / 0 errors; tests 67 passed,
   6 skipped; `dotnet pack -c Release -p:CI=true` produced 5 `.nupkg` + 5 `.snupkg` with dll, xml, README.md, icon.png,
   license expression and a SourceLink map in the pdb.
